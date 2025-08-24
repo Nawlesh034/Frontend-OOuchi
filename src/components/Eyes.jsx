@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from "react";
+import { Link, Element } from "react-scroll";
 
 function Eyes() {
   const [rotate, setRotate] = useState(0);
@@ -21,7 +22,7 @@ function Eyes() {
   });
 
   return (
-    <div className="eyes w-full h-[300px] md:h-[800px] overflow-hidden">
+    <Element name ="work" className="eyes w-full h-[300px] md:h-[800px] overflow-hidden">
       <div
         data-scroll
         data-scroll-section
@@ -55,7 +56,7 @@ function Eyes() {
           </div>
         </div>
       </div>
-    </div>
+    </Element>
   );
 }
 

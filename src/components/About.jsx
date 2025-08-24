@@ -1,13 +1,16 @@
 import React from "react";
 import { FaArrowUpLong } from "react-icons/fa6";
-
+import { Link, Element } from "react-scroll";
 function About() {
+
   return (
-    <div
+    <Element
+      name="about"
       data-scroll
       data-scroll-section
       data-scroll-speed="0.01"
-      className="w-full bg-[#1d1f1e] rounded-t-3xl py-10 sm:py-20"
+      className="w-full bg-[#1d1f1e] rounded-t-3xl py-10 sm:py-20 scroll-smooth"
+      
     >
       <div className="container w-full">
         <h1 className="sm:text-3xl text-xl sm:leading-normal font-medium mb-10 border-b-[1px] border-zinc-700 pb-10">
@@ -35,7 +38,7 @@ function About() {
           />
         </div>
       </div>
-    </div>
+    </Element>
   );
 }
 

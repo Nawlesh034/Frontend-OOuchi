@@ -1,6 +1,7 @@
 import { motion, useAnimation } from "framer-motion";
 import React from "react";
 import { FaArrowUpLong } from "react-icons/fa6";
+import { Link, Element } from "react-scroll";
 
 function Featured() {
   // array to animate two cards
@@ -17,7 +18,7 @@ function Featured() {
     });
   };
   return (
-    <div className="container w-full sm:pt-20 pt-10">
+    <Element name="insights" className="container w-full sm:pt-20 pt-10">
       <div className="w-full border-b-[1px] border-zinc-700 pb-5">
         <h1 className="text-4xl sm:text-6xl">Featured Projects</h1>
       </div>
@@ -87,7 +88,7 @@ function Featured() {
         See all Projects
         <FaArrowUpLong className="rotate-45 origin-center translate-y-[2px]" />
       </div>
-    </div>
+    </Element>
   );
 }
 

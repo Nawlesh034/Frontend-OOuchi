@@ -1,8 +1,9 @@
 import React from "react";
+import { Link, Element } from "react-scroll";
 
 function Cards() {
   return (
-    <div className="container w-full flex flex-col md:flex-row gap-5 py-20">
+    <Element name="contact" className="container w-full flex flex-col md:flex-row gap-5 py-20">
       <div className="card relative flex items-center justify-center lg:w-1/2 md:w-full h-96 bg-[#004D43] rounded-xl">
         <img
           src="https://ochi.design/wp-content/uploads/2022/04/logo001.svg"
@@ -35,7 +36,7 @@ function Cards() {
           </button>
         </div>
       </div>
-    </div>
+    </Element>
   );
 }
 

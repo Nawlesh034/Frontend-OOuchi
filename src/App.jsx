@@ -19,7 +19,7 @@ function App() {
   });
 
   return (
-    <div className="w-full min-h-screen bg-zinc-900 text-white">
+    <div className="w-full min-h-screen bg-zinc-900 text-white scroll-smooth">
       <Navbar />
       <HeroSection />
       <Marquee />

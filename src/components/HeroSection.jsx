@@ -1,10 +1,11 @@
 import { motion } from "framer-motion";
 import React from "react";
 import { FaArrowUpLong } from "react-icons/fa6";
+import { Link, Element } from "react-scroll";
 
 function HeroSection() {
   return (
-    <div
+    <Element name ="services"
       data-scroll
       data-scroll-section
       data-scroll-speed="-0.3"
@@ -59,7 +60,7 @@ function HeroSection() {
           </div>
         </div>
       </div>
-    </div>
+    </Element>
   );
 }
 
